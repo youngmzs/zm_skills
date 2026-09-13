@@ -1,0 +1,33 @@
+{
+  "name": "grok-delegate",
+  "version": "0.1.0",
+  "description": "Delegate implementation or read-only review to the local Grok CLI with live progress.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "MIT",
+  "keywords": [
+    "grok",
+    "delegation",
+    "coding-agent",
+    "progress"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Grok Delegate",
+    "shortDescription": "Delegate work to Grok with live CLI progress.",
+    "longDescription": "Grok Delegate runs implementation with Grok always-approve, provides read-only code review, and retains requested Git worktrees. The calling agent verifies the result independently.",
+    "developerName": "Local developer",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $grok-delegate to implement this with Grok and show live progress.",
+      "Ask Grok to review these changes in read-only mode and validate the findings.",
+      "Use Grok in a retained worktree to implement this change."
+    ],
+    "brandColor": "#1DA1F2"
+  }
+}

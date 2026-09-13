@@ -1,0 +1,26 @@
+{
+  "name": "grok-delegate",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A synchronous CLI for delegating work to Grok with live progress.",
+  "type": "commonjs",
+  "bin": {
+    "grok-delegate": "bin/grok-delegate.cjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "install:codex": "node scripts/install.cjs --target=codex",
+    "uninstall:codex": "node scripts/install.cjs --target=codex --uninstall",
+    "install:agents": "node scripts/install.cjs --target=agents",
+    "uninstall:agents": "node scripts/install.cjs --target=agents --uninstall",
+    "install:trae": "node scripts/install.cjs --target=trae",
+    "uninstall:trae": "node scripts/install.cjs --target=trae --uninstall",
+    "install:trae-cn": "node scripts/install.cjs --target=trae-cn",
+    "uninstall:trae-cn": "node scripts/install.cjs --target=trae-cn --uninstall",
+    "install:all": "node scripts/install.cjs --target=all",
+    "uninstall:all": "node scripts/install.cjs --target=all --uninstall"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
