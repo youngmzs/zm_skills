@@ -1,0 +1,27 @@
+{
+  "name": "codex-delegate",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A zero-dependency CLI and Skill for delegating implementation and read-only review tasks to the local Codex CLI with live progress.",
+  "type": "commonjs",
+  "bin": {
+    "codex-delegate": "bin/codex-delegate.cjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "install:bin": "node scripts/install.cjs --target=bin",
+    "uninstall:bin": "node scripts/install.cjs --target=bin --uninstall",
+    "install:antigravity": "node scripts/install.cjs --target=antigravity",
+    "uninstall:antigravity": "node scripts/install.cjs --target=antigravity --uninstall",
+    "install:agents": "node scripts/install.cjs --target=agents",
+    "uninstall:agents": "node scripts/install.cjs --target=agents --uninstall",
+    "install:claude": "node scripts/install.cjs --target=claude",
+    "uninstall:claude": "node scripts/install.cjs --target=claude --uninstall",
+    "install:all": "node scripts/install.cjs --target=all",
+    "uninstall:all": "node scripts/install.cjs --target=all --uninstall",
+    "install:local": "npm run install:all"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
