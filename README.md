@@ -7,6 +7,9 @@ directory groups one Skill or plugin project.
 
 - [grok-delegate](grok-delegate/) — delegates implementation or read-only code
   review to the local Grok CLI.
+- [codex-delegate](codex-delegate/) — delegates implementation, debugging, and
+  read-only code review to the local Codex CLI, with live progress and optional
+  Git worktrees for implementation.
 
 ## Install `grok-delegate` in Codex
 
